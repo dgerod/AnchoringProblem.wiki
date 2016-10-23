@@ -1,4 +1,6 @@
-**Anchoring** is the problem of connecting, inside an artificial system, symbols and sensor data that refer to the same physical objects in the external world. This problem needs to be solved in any robotic system that incorporates a symbolic component. More information in [[Coradeschi, 2003](https://www.cs.utexas.edu/~kuipers/readings/Coradeschi-ras-03.pdf)].
+Working progress on the _study of the Anchoring Problem in Generalist Robots_.
+
+Anchoring is the problem of connecting, inside an artificial system, symbols and sensor data that refer to the same physical objects in the external world. This problem needs to be solved in any robotic system that incorporates a symbolic component. More information in [[Coradeschi, 2003](https://www.cs.utexas.edu/~kuipers/readings/Coradeschi-ras-03.pdf)].
 
 Repositories that are involved in this work:
 * [ROSPlan](https://github.com/dgerod/ROSPlan)
