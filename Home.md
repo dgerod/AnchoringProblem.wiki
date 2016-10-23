@@ -1,6 +1,6 @@
-Welcome to my _Anchoring Problem_ wiki!
+**Anchoring** is the problem of connecting, inside an artificial system, symbols and sensor data that refer to the same physical objects in the external world. This problem needs to be solved in any robotic system that incorporates a symbolic component. More information in [[Coradeschi, 2003](https://www.cs.utexas.edu/~kuipers/readings/Coradeschi-ras-03.pdf)].
 
-Other repositories involved in this work:
+Repositories that are involved in this work:
 * [ROSPlan](https://github.com/dgerod/ROSPlan)
 * [rosplan_interface](https://github.com/dgerod/rosplan_interface)
 * [ros_tools](https://github.com/dgerod/ros_tools)
